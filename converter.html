@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SigmaConvert | Конвертер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">Sigma Convert</a>
+            <nav class="nav">
+                <a href="index.html" class="nav__link">Главная</a>
+                <a href="converter.html" class="nav__link">Конвертер</a>
+                <a href="about.html" class="nav__link">О проекте</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="converter">
+            <div class="container">
+                <h1 class="converter__title">Выберите категорию и единицы измерения, введите значение — получите результат мгновенно</h1>
+                
+                <div class="converter__form">
+                    <div class="form-group">
+                        <label for="category" class="form-label">Категория</label>
+                        <select id="category" class="form-select">
+                            <option value="length">Длина</option>
+                            <option value="mass">Масса</option>
+                            <option value="temperature">Температура</option>
+                            <option value="volume">Объем</option>
+                            <option value="time">Время</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fromUnit" class="form-label">Исходная единица</label>
+                            <select id="fromUnit" class="form-select"></select>
+                        </div>
+                        <div class="form-group">
+                            <label for="toUnit" class="form-label">Целевая единица</label>
+                            <select id="toUnit" class="form-select"></select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inputValue" class="form-label">Ввод значения</label>
+                        <input type="number" id="inputValue" class="form-input" placeholder="Введите ваше значение" step="any" value="1">
+                    </div>
+
+                    <!-- Кнопка "Перевести" удалена — конвертация происходит автоматически -->
+
+                    <div class="result">
+                        <h3 class="result__label">Результат</h3>
+                        <div id="resultValue" class="result__value">0.0000</div>
+                        <div id="resultUnit" class="result__unit"></div>
+                        <div id="errorMessage" class="error-message"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer__text">© 2025 SigmaConvert</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
